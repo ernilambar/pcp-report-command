@@ -22,10 +22,10 @@ Feature: Basic setup
       add_action(
           'init',
           function () {
-            $number = mt_rand( 10, 100 );
-            echo $number;
+              $number = mt_rand( 10, 100 );
+              echo $number;
           }
-        );
+      );
       """
 
     When I try `wp pcp-report foo-sample`

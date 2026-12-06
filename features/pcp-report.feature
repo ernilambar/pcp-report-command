@@ -28,10 +28,10 @@ Feature: Check report
       add_action(
           'init',
           function () {
-            $number = mt_rand( 10, 100 );
-            echo $number;
+              $number = mt_rand( 10, 100 );
+              echo $number;
           }
-        );
+      );
       """
 
     When I run `wp eval 'echo WP_CLI\Utils\get_cache_dir() . "/pcp-report";'`
@@ -100,10 +100,10 @@ Feature: Check report
       add_action(
           'init',
           function () {
-            $number = mt_rand( 10, 100 );
-            echo $number;
+              $number = mt_rand( 10, 100 );
+              echo $number;
           }
-        );
+      );
       """
     And a custom-group-config.json file:
       """
@@ -181,10 +181,10 @@ Feature: Check report
       add_action(
           'init',
           function () {
-            $number = mt_rand( 10, 100 );
-            echo $number;
+              $number = mt_rand( 10, 100 );
+              echo $number;
           }
-        );
+      );
       """
     And a custom-group-config.json file:
       """

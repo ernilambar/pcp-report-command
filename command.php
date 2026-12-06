@@ -13,7 +13,7 @@ if ( ! class_exists( 'WP_CLI', false ) ) {
 
 $wpcli_pcp_report_autoload = __DIR__ . '/vendor/autoload.php';
 
-if ( file_exists( $wpcli_pcp_report_autoload ) ) {
+if ( ! class_exists( Report_Command::class ) && file_exists( $wpcli_pcp_report_autoload ) ) {
 	require_once $wpcli_pcp_report_autoload;
 }
 
